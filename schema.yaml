@@ -1,0 +1,16 @@
+asyncapi: '2.6.0'
+info:
+  title: Simple Example
+  version: '1.0.0'
+  description: A minimal AsyncAPI example with one channel and one message.
+
+channels:
+  simple/channel:
+    publish:
+      message:
+        name: SimpleMessage
+        payload:
+          type: object
+          properties:
+            hello:
+              type: string
